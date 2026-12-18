@@ -1,0 +1,170 @@
+{
+    "reddit_full": {
+        "max_query_len": 420,
+        "max_queries": 132409197,
+        "max_pas_len": 1244,
+        "max_passages": 132409198
+    },
+    "amazon_reviews_full": {
+        "max_query_len": 319,
+        "max_queries": 78715719,
+        "max_pas_len": 637,
+        "max_passages": 78715720
+    },
+    "paq_full": {
+        "max_query_len": 43,
+        "max_queries": 107749089,
+        "max_pas_len": 929,
+        "max_passages": 107749090
+    },
+    "s2orc_citation_title_full": {
+        "max_query_len": 276,
+        "max_queries": 15444449,
+        "max_pas_len": 267,
+        "max_passages": 15444450
+    },
+    "s2orc_title_abstract_full": {
+        "max_query_len": 262,
+        "max_queries": 72103163,
+        "max_pas_len": 697,
+        "max_passages": 72103164
+    },
+    "s2orc_abstract_citation_full": {
+        "max_query_len": 884,
+        "max_queries": 15279779,
+        "max_pas_len": 953,
+        "max_passages": 15279780
+    },
+    "wikianswers_full": {
+        "max_query_len": 207,
+        "max_queries": 20175005,
+        "max_pas_len": 190,
+        "max_passages": 20175006
+    },
+    "wiki_title_body_full": {
+        "max_query_len": 109,
+        "max_queries": 12396097,
+        "max_pas_len": 940,
+        "max_passages": 12396098
+    },
+    "gooaq_full": {
+        "max_query_len": 60,
+        "max_queries": 2562275,
+        "max_pas_len": 292,
+        "max_passages": 2562276
+    },
+    "codesearch_full": {
+        "max_query_len": 371,
+        "max_queries": 1728045,
+        "max_pas_len": 713,
+        "max_passages": 1728046
+    },
+    "yahoo_title_answer_full": {
+        "max_query_len": 115,
+        "max_queries": 553451,
+        "max_pas_len": 635,
+        "max_passages": 553452
+    },
+    "agnews_full": {
+        "max_query_len": 303,
+        "max_queries": 840575,
+        "max_pas_len": 360,
+        "max_passages": 840576
+    },
+    "amazon_qa_full": {
+        "max_query_len": 353,
+        "max_queries": 452273,
+        "max_pas_len": 375,
+        "max_passages": 452274
+    },
+    "yahoo_qa_full": {
+        "max_query_len": 466,
+        "max_queries": 286953,
+        "max_pas_len": 591,
+        "max_passages": 286954
+    },
+    "yahoo_title_question_full": {
+        "max_query_len": 217,
+        "max_queries": 426639,
+        "max_pas_len": 548,
+        "max_passages": 426640
+    },
+    "ccnews_full": {
+        "max_query_len": 256,
+        "max_queries": 707339,
+        "max_pas_len": 666,
+        "max_passages": 707340
+    },
+    "npr_full": {
+        "max_query_len": 73,
+        "max_queries": 730149,
+        "max_pas_len": 484,
+        "max_passages": 730150
+    },
+    "eli5_full": {
+        "max_query_len": 257,
+        "max_queries": 213561,
+        "max_pas_len": 361,
+        "max_passages": 213562
+    },
+    "cnn_full": {
+        "max_query_len": 333,
+        "max_queries": 587041,
+        "max_pas_len": 392,
+        "max_passages": 587042
+    },
+    "stackexchange_question_question_full": {
+        "max_query_len": 139,
+        "max_queries": 146419,
+        "max_pas_len": 160,
+        "max_passages": 146420
+    },
+    "stackexchange_title_body_full": {
+        "max_query_len": 633,
+        "max_queries": 161389,
+        "max_pas_len": 685,
+        "max_passages": 161390
+    },
+    "stackexchange_body_body_full": {
+        "max_query_len": 804,
+        "max_queries": 131377,
+        "max_pas_len": 716,
+        "max_passages": 131378
+    },
+    "sentence_compression_full": {
+        "max_query_len": 334,
+        "max_queries": 347207,
+        "max_pas_len": 52,
+        "max_passages": 347208
+    },
+    "wikihow_full": {
+        "max_query_len": 49,
+        "max_queries": 192057,
+        "max_pas_len": 242,
+        "max_passages": 192058
+    },
+    "altlex_full": {
+        "max_query_len": 337,
+        "max_queries": 221415,
+        "max_pas_len": 337,
+        "max_passages": 221416
+    },
+    "quora_full": {
+        "max_query_len": 125,
+        "max_queries": 89769,
+        "max_pas_len": 124,
+        "max_passages": 89770
+    },
+    "simplewiki_full": {
+        "max_query_len": 320,
+        "max_queries": 195433,
+        "max_pas_len": 356,
+        "max_passages": 195434
+    },
+    "squad_full": {
+        "max_query_len": 77,
+        "max_queries": 50233,
+        "max_pas_len": 357,
+        "max_passages": 50234
+    }
+}

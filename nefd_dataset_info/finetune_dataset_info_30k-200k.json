@@ -1,0 +1,62 @@
+{
+    "msmarco_distillation_simlm_rescored_reranked_min15": {
+        "max_query_len": 211,
+        "max_queries": 485721,
+        "max_pas_len": 513,
+        "max_passages": 96390368
+    },
+    "nq_cocondensor_hn_mine_reranked_min15": {
+        "max_query_len": 44,
+        "max_queries": 70002,
+        "max_pas_len": 435,
+        "max_passages": 2166323
+    },
+    "hotpotqa_hn_mine_shuffled": {
+        "max_query_len": 198,
+        "max_queries": 170000,
+        "max_pas_len": 444,
+        "max_passages": 17170000
+    },
+    "fever_hn_mine": {
+        "max_query_len": 145,
+        "max_queries": 140085,
+        "max_pas_len": 479,
+        "max_passages": 14148585
+    },
+    "medi_sts_wiki_rephrasal": {
+        "max_query_len": 62,
+        "max_queries": 25000,
+        "max_pas_len": 84,
+        "max_passages": 525000
+    },
+    "medi_sts_stackexchange_dupe": {
+        "max_query_len": 783,
+        "max_queries": 100591,
+        "max_pas_len": 909,
+        "max_passages": 2112411
+    },
+    "medi_sts_flickr_sampled": {
+        "max_query_len": 68,
+        "max_queries": 51186,
+        "max_pas_len": 81,
+        "max_passages": 1126053
+    },
+    "nli_simcse_50negs_fixed": {
+        "max_query_len": 304,
+        "max_queries": 275595,
+        "max_pas_len": 304,
+        "max_passages": 14354063
+    },
+    "reddit_triples": {
+        "max_query_len": 462,
+        "max_queries": 200000,
+        "max_pas_len": 485,
+        "max_passages": 5200576
+    },
+    "medi_supernli_sampled": {
+        "max_query_len": 485,
+        "max_queries": 177639,
+        "max_pas_len": 485,
+        "max_passages": 3908024
+    }
+}
